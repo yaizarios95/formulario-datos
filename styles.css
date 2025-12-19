@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffc0cb; /* rosa claro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #fff0f5;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.imagenes-arriba img {
+  width: 100px;
+  margin: 5px;
+}
+
+.formulario input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 16px;
+}
+
+/* Campo descripción grande y visible */
+#descripcion {
+  width: 90%;
+  height: 400px; /* altura grande para imágenes */
+  margin: 15px auto;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow-y: auto;
+  min-height: 150px; /* asegura que sea visible inicialmente */
+}
+
+/* Placeholder funcional para contenteditable */
+#descripcion:empty:before {
+  content: "Descripción (puedes pegar imágenes aquí)";
+  color: #aaa;
+  pointer-events: none; /* no bloquea escritura */
+  display: block;
+}
+
+/* Ajuste de imágenes pegadas */
+#descripcion img {
+  max-width: 100%; /* se ajustan al ancho del div */
+  height: auto;    /* mantiene proporción */
+  display: block;
+  margin: 5px 0;
+}
+
+#copiarBtn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#copiarBtn:hover {
+  background-color: #ff1493;
+}

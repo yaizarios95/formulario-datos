@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Llamadas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Imágenes arriba -->
+    <div class="imagenes-arriba">
+      <img src="imagen/versia.jpg" alt="versia">
+      <img src="imagen/ccasa.jpg" alt="ccasa">
+    </div>
+
+    <!-- Campos del formulario -->
+    <div class="formulario">
+      <input type="text" id="nombre" placeholder="Nombre y Apellidos">
+      <input type="text" id="entidad" placeholder="Entidad">
+      <input type="tel" id="telefono" placeholder="Teléfono">
+      <input type="email" id="correo" placeholder="Correo Electrónico">
+
+      <div id="descripcion" contenteditable="true" placeholder="Descripción (puedes pegar imágenes aquí)"></div>
+
+      <button id="copiarBtn">Copiar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
